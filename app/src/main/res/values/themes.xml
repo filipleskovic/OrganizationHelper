@@ -1,0 +1,5 @@
+<resources>
+    <!-- AppCompat tema treba BiometricPromptu na Androidu 8.x -->
+    <style name="Theme.Kalendar" parent="Theme.AppCompat.DayNight.NoActionBar" />
+    <color name="ikona_pozadina">#24507A</color>
+</resources>

@@ -1,0 +1,29 @@
+# Gradle i Kotlin
+.gradle/
+.kotlin/
+build/
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Lokalne postavke računala (putanja do Android SDK-a)
+local.properties
+
+# Potpisni ključ: NIKAD ne commitati, ali obavezno napraviti backup
+keystore.properties
+*.jks
+*.keystore
+
+# Gotove aplikacije
+*.apk
+*.aab
+
+# Zapisi i sistemske datoteke
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
